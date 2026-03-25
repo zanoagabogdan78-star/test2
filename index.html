@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Pomodoro</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="timer-container">
+        <h1 class="title">Timp pana cand Dan joaca tenis</h1>
+        <div class="settings">
+            <label for="timeInput">Minutes</label>
+            <input type="number" id="timeInput" min="1" max="180" value="25" class="time-input">
+        </div>
+        <div class="timer-ring">
+            <svg class="progress-ring" width="300" height="300">
+                <circle class="progress-ring__circle--bg" stroke-width="12" fill="transparent" r="140" cx="150" cy="150"/>
+                <circle class="progress-ring__circle" stroke-width="12" fill="transparent" r="140" cx="150" cy="150"/>
+            </svg>
+            <div id="display" class="time-display">25:00</div>
+        </div>
+        <div class="controls">
+            <button id="startBtn" class="btn btn-primary">Start</button>
+            <button id="resetBtn" class="btn btn-secondary">Reset</button>
+        </div>
+    </div>
+    
+    <div class="tracker-container">
+        <h2 class="tracker-title">Saptamana Curenta</h2>
+        <div class="tracker-body">
+            <label for="setLossInput" class="tracker-label">cate BATAI A MANCAT DAN SAPTAMANA ASTA:</label>
+            <select id="setLossInput" class="tracker-select">
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+            </select>
+            <button id="addSetsBtn" class="btn btn-primary tracker-btn">Adauga</button>
+            <div class="tracker-result">
+                <div class="result-label">Total Pierdute:</div>
+                <div id="totalLostSets" class="total-number">0</div>
+            </div>
+            <button id="resetSetsBtn" class="btn btn-secondary tracker-reset-btn">Resetare Total</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
